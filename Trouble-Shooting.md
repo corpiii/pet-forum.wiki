@@ -1,4 +1,4 @@
-### mysql과 mariadb
+### mysql과 mariadb 어떤걸 선택할까
 
 mariaDB가 이것저것 추가된 기능이 많고 커넥션 풀 또한 20만개 이상을 유지할 수 있어 더 좋다고 한다.
 
